@@ -20,7 +20,8 @@ export default function Header() {
     <header className="site-header">
       <div className="wrap bar">
         <Link href="/" className="wordmark" aria-label="yazh.studios home">
-          <Image src="/logo_horizontal_rb.png" alt="" width={26} height={48} priority className="logo-mark" />
+          <Image src="/logo_horizontal_rb.png" alt="" width={27} height={48} priority unoptimized className="logo-mark" />
+
         </Link>
         <nav id="primary-nav" className={`nav ${open ? "open" : ""}`} aria-label="Primary">
           {links.map((l) => (
